@@ -1,0 +1,10 @@
+#student-flow { position: relative; }
+.flow-stage { font-weight: 600; font-size: 13px; fill: #222; }
+.flow-label { font-size: 12px; fill: #222; paint-order: stroke; stroke: white; stroke-width: 3px; }
+.flow-tip { position: absolute; pointer-events: none; background: white; border: 1px solid #ccc;
+  border-radius: 6px; padding: 6px 9px; font-size: 12px; box-shadow: 0 2px 6px rgba(0,0,0,.12);
+  transition: opacity .1s; max-width: 260px; }
+.lead.fs-6 { font-weight: 500; }
+nav.navbar, nav.navbar.navbar-inverse, nav.navbar.navbar-default, nav.navbar.bg-primary, nav.navbar.bg-dark { background-color: #2C3E50 !important; }
+.navbar .nav-link, .navbar .navbar-brand { color: rgba(255,255,255,.85) !important; }
+.navbar .nav-link.active { color: #fff !important; font-weight: 600; }
